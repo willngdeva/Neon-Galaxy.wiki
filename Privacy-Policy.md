@@ -1,4 +1,4 @@
-**Privacy Policy of "Neon Galaxy"**
+# **Privacy Policy of "Neon Galaxy"**
 
 This privacy policy governs your use of the software application Neon Galaxy mobile devices that was created by Will NG.
 
@@ -11,34 +11,41 @@ The game is powered by the Unity game engine (that is, made with Unity), and as 
 
 
 **Does the Application collect precise information that can be used to identify you?**
+
 This Application does not collect precise information that can be used to identify you.
 
 
 
 **Does the Application collect precise real time location information of the device?**
+
 This Application does not collect precise information about the location of your mobile device.
 
 
 
 **What are my opt-out rights?**
+
 You can stop all collection of information by uninstalling the application.
 
 
 
 **Children**
+
 We do not use the application to knowingly solicit data from or market to children under the age of 13.
 
 
 
 **Changes**
+
 This Privacy Policy may be updated from time to time for any reason. We will notify you of any changes to our Privacy Policy by posting the new Privacy Policy here. You are advised to consult this Privacy Policy regularly for any changes, as continued use is deemed approval of all changes.
 
 
 
 **Your Consent**
+
 By using the application, you are consenting to the processing of your information as set forth in this Privacy Policy now and as amended by us.
 
 
 
 **Contact us**
+
 If you have any questions regarding privacy while using the application, or have questions about our practices, please contact us via email at will.ng.deva@gmail.com
