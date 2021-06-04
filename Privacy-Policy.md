@@ -1,6 +1,6 @@
 ### **Privacy Policy of "Neon Galaxy"**
 
-This privacy policy governs your use of the software application Neon Galaxy mobile devices that was created by Will NG.
+This privacy policy governs your use of the software application Neon Galaxy mobile on devices that was created by Will NG.
 
 
 
